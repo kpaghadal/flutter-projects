@@ -111,8 +111,8 @@ List<Product> products = [
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text('${product.productName}',style:TextStyle(fontSize: 30, overflow: TextOverflow.ellipsis),maxLines: 2,),
-                    Text('${product.description}',style:TextStyle(fontSize: 15, overflow: TextOverflow.ellipsis),maxLines: 2,),
+                    Text(product.productName,style:TextStyle(fontSize: 30, overflow: TextOverflow.ellipsis),maxLines: 2,),
+                    Text(product.description,style:TextStyle(fontSize: 15, overflow: TextOverflow.ellipsis),maxLines: 2,),
                   ],
                 ),
               ),

@@ -85,8 +85,8 @@ class _NotesScreenState extends State<NotesScreen> {
               itemCount: notes.length,
               itemBuilder:
                   (context, index) => ListTile(
-                    title: Text('${notes[index].title}'),
-                    subtitle: Text('${notes[index].description}'),
+                    title: Text(notes[index].title),
+                    subtitle: Text(notes[index].description),
                     trailing: SizedBox(
                       width: MediaQuery.of(context).size.width * 0.25,
                       child: Row(

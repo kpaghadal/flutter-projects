@@ -1,7 +1,8 @@
+import 'package:e_com_app/cart_page.dart';
 import 'package:flutter/material.dart';
 
 class LoginPage extends StatefulWidget {
-  LoginPage({super.key});
+  const LoginPage({super.key});
 
   @override
   State<LoginPage> createState() => _LoginPageState();
@@ -35,10 +36,11 @@ class _LoginPageState extends State<LoginPage> {
               ElevatedButton(
                 onPressed: () {
                   print(
-                    "Button clicked " + userTxtCtr.text + " " + pwdTxtCtr.text,
+                    "Button clicked ${userTxtCtr.text} ${pwdTxtCtr.text}",
                   );
                   if(userTxtCtr.text==pwdTxtCtr.text){
-                    msg = "Welcome "+userTxtCtr.text;
+                    msg = "Welcome ${userTxtCtr.text}";
+                    Navigator.push(context, MaterialPageRoute(builder:(context) => CartPage(),));
                   }else{
                     msg = "Invalid credentials";
                   }
